@@ -9,7 +9,7 @@ triggers:
   - "bridge words"
   - "prevent false inference"
 risk: unverified
-author: william-fitzpatrick
+author: paul-kirby
 tags: [kirby, ai-agent, workflow]
 ---
 
