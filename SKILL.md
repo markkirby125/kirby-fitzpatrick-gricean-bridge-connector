@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kirby-fitzpatrick-gricean-bridge-connector
 description: "Couple actor-verb cores with explicit logical connectors to clarify causality. Use this when working on fitzpatrick gricean bridge connector."
 category: "Writing & Communication"
